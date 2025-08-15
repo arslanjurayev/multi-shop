@@ -89,13 +89,12 @@ body{
     display: flex;
     flex-direction: column;
 }
+
 .custom-service span{
     color: black;
     font-weight: 700;
     font-size: 1.25rem;
 }
-
-
 
 .shop-detail{
     display: flex;
@@ -103,7 +102,8 @@ body{
     height: 4rem;
     background-color: #343a40;
 }
-.kategory{
+
+.kategory {
     display: flex;
     align-items: center;
     padding-left: 3rem;
@@ -141,8 +141,6 @@ body{
     border-radius: 50%;
 }
 
-
-
 .images{
     display: flex;
     width: 100%;
@@ -151,10 +149,12 @@ body{
     margin-left: 1rem;
     opacity: 90%;
 }
+
 .images img{
     width: 70%;
     height: 25rem;
 }
+
 .save{
     display: flex; 
     gap: 2rem;
@@ -166,19 +166,23 @@ body{
     z-index: 1000;
     object-fit: fill;
 }
+
 .save-text{
     color: blanchedalmond;
     position: absolute;
     text-align: center;
 }
+
 .save img{
     overflow: hidden;
     object-fit: fill;
 }
+
 .save img:hover{
     transform: scale(1.25) rotate(5deg);
     transition: all 0.5s ease-out;
 }
+
 .save-text button{
     background-color: #FFD333;
     color: #343a40;
