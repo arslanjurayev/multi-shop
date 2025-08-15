@@ -1,20 +1,22 @@
-*{
+* {
     margin-top: 0;
     padding: 0;
     box-sizing: border-box;
     
 }
-body{
+body {
     background-color: #F5F5F5;
 }
-.header{
+
+.header {
     display: flex;
     width: 100%;
     height: 100%;
     padding-left: 1rem;
     background-color: #F5F5F5;
 }
-.main{
+
+.main {
     width: 50%;
     height: 3.125rem;
     display: flex;
@@ -22,15 +24,17 @@ body{
     gap: 1.25rem;
     align-items: center;
 }
-.main a{
+
+.main a {
     color: #6C757D;
     text-decoration: none;
 }
-.main a:hover{
+
+.main a:hover {
     text-decoration: underline;
     color:#6C757D;
 }
-.main-2{
+.main-2 {
     display: flex;
     align-items: center;
     width: 50%;
@@ -38,7 +42,7 @@ body{
     gap: 0.625rem;
     padding-right: 1rem;
 }
-.main-2 button{
+.main-2 button {
     background-color: #FFFFFF;
     border: none;
     width: 6.25rem;
